@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SkillDesk · Codex 技能管理器</title><link rel="stylesheet" href="style.css">
+<body><aside><header><b><i data-lucide="layers"></i></b>SkillDesk</header>
+<nav id="groups"></nav><footer><i data-lucide="shield-check"></i>仅管理技能开关</footer></aside>
+<main><div class="bar"><div><small>Codex / 本地工作区</small><h1>技能管理</h1></div><div class="row"><button id="reload" title="重新扫描"><i data-lucide="refresh-cw"></i></button><button id="history"><i data-lucide="history"></i>备份与恢复</button><button id="save" class="primary"><i data-lucide="plus"></i>保存场景</button></div></div>
+<section><div class="bar"><div class="row" id="modes">
+<button data-mode="smart"><i data-lucide="sparkles"></i>智能</button>
+<button data-mode="scene"><i data-lucide="layers"></i>场景</button>
+<button data-mode="manual"><i data-lucide="sliders-horizontal"></i>手动</button>
+</div><button id="recent"><i data-lucide="list-filter"></i>匹配记录</button></div>
+<div class="bar"><small id="modeStatus"></small><span id="summary"></span></div>
+<div id="scenePanel"><div id="scenes" class="row"></div>
+<form class="row" id="intent"><i data-lucide="sparkles"></i><input id="phrase" required placeholder="查找使用场景" autocomplete="off"><label title="提交后，仅唯一匹配时自动应用"><input type="checkbox" id="auto">自动切换</label><button title="匹配场景"><i data-lucide="arrow-right"></i></button></form><div id="matches"></div></div></section>
+<div class="bar tools"><h2 id="title"></h2><div class="row"><label class="search"><i data-lucide="search"></i><input placeholder="搜索技能" id="query"></label><select id="filter"><option value="all">全部状态</option><option value="on">已启用</option><option value="off">已停用</option></select></div></div>
+<div class="bar strip"><span id="count"></span><div class="row"><button id="enable">批量启用</button><button id="disable">批量停用</button></div></div>
+<div id="list"></div>
+<div id="dock" hidden><span id="delta"></span><div class="row"><button id="undo">撤销</button><button class="primary" id="apply">应用更改</button></div></div></main>
+<dialog><div class="bar"><h2 id="heading"></h2><button id="close" title="关闭"><i data-lucide="x"></i></button></div><div id="body"></div></dialog><div id="notice" role="status" hidden></div>
+<script src="icons.js"></script><script src="app.js"></script></body></html>

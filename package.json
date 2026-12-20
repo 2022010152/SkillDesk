@@ -1,0 +1,15 @@
+{
+  "name": "skilldesk",
+  "private": true,
+  "description": "Local skill manager and prompt routing for Codex",
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node --test skilldesk.test.cjs",
+    "index": "node semantic.cjs --index"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "3.8.1",
+    "lucide": "^1.94.0",
+    "smol-toml": "^1.9.1"
+  }
+}

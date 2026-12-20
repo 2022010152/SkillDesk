@@ -1,0 +1,14 @@
+/node_modules/
+/models/
+/data/
+/work/
+.codex/
+.env*
+config.toml
+hooks.json
+auth.json
+*.tmp
+*.key
+*.pem
+*.bak
+*.log
